@@ -4,7 +4,7 @@ A full-stack MERN application built for the **Frigga Cloud Labs Software Develop
 
 ## Project Links
 
-- **Repository:** `<YOUR_GITHUB_REPOSITORY_URL>`
+- **Repository:** https://github.com/Krish1paul/Cloudesk
 - **Documentation:** [Architecture](docs/ARCHITECTURE.md) · [API Reference](docs/API.md) · [Testing](docs/TESTING.md) · [Antigravity Usage](docs/ANTIGRAVITY_USAGE.md)
 
 ---
