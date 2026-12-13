@@ -5,7 +5,6 @@ A full-stack MERN application built for the **Frigga Cloud Labs Software Develop
 ## Project Links
 
 - **Repository:** `<YOUR_GITHUB_REPOSITORY_URL>`
-- **Live Demo:** `<LIVE_DEMO_URL_IF_DEPLOYED>`
 - **Documentation:** [Architecture](docs/ARCHITECTURE.md) · [API Reference](docs/API.md) · [Testing](docs/TESTING.md) · [Antigravity Usage](docs/ANTIGRAVITY_USAGE.md)
 
 ---
