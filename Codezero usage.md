@@ -2,8 +2,6 @@
 
 ## CodeZero-Assisted Activities
 
-To maintain a clear separation of tool usage: **Antigravity** was used for end-to-end feature implementation, security fixes, and test authoring, whereas **CodeZero** was used for selected repository analysis and review. Only activities with actual CodeZero usage are marked as completed below.
-
 ### 1. Repository Architecture and Security Review *(Completed)*
 - **Role of CodeZero:** Used for read-only repository analysis of CloudDesk's backend/frontend structure and overall security posture.
 - **Boundary:** CodeZero was used for analysis and review only; no application code changes are attributed to CodeZero for this activity.
