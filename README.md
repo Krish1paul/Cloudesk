@@ -213,5 +213,3 @@ See [docs/TESTING.md](docs/TESTING.md) for the complete test matrix and coverage
 | 3 | **Review of authentication, JWT security and authorization** | **Proposed (not yet verified in CodeZero)** | Planned for independent CodeZero review; currently verified via Antigravity audit and `server/tests/api.test.js`. |
 | 4 | **Review of backend integration tests and test coverage** | **Proposed (not yet verified in CodeZero)** | Planned for independent CodeZero review; the 21-test suite has been executed locally against MongoDB Atlas. |
 | 5 | **Review of API validation, error handling and production readiness** | **Proposed (not yet verified in CodeZero)** | Planned for independent CodeZero review; validation and error-handling fixes were implemented during Milestone 5. |
-
-See [docs/ANTIGRAVITY_USAGE.md](docs/ANTIGRAVITY_USAGE.md#codezero-assisted-activities) for full details on each activity.
